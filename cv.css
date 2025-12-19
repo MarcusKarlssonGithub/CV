@@ -1,0 +1,16 @@
+body {
+  background-color: lightblue;
+  max-width: 500px;
+  margin: auto;
+  
+}
+    h1  {
+        text-align: center;
+    }
+    h3  {
+        text-align: center;
+    }
+    .contacts {
+        text-align: center;
+        font-size: 14px;
+    }
